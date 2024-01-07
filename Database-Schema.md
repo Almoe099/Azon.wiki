@@ -1,5 +1,6 @@
 # Postgres Database Schema
 
+`user`
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
