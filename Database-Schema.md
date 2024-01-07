@@ -10,3 +10,20 @@
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
+
+## `products`
+
+| column name   | data type | details                   |
+|---------------|-----------|---------------------------|
+| `id`          | integer   | not null, primary key     |
+| `name`        | string    | not null, indexed, unique |
+| `price`       | integer   | not null                  |
+| `description` | string    | not null                  |
+| `created_at`  | datetime  | not null                  |
+| `updated_at`  | datetime  | not null                  |
+
+## `cart`
+
+## `reviews`
+
+
