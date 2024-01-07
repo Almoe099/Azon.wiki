@@ -1,0 +1,1 @@
+Azon is a clone of Amazon- a subscription streaming service that offers users a media library of films and television series. A Netflix user can create unique profiles after signing up and view, like (or dislike), and add (to a My List category) specific titles from its library. It also curates titles based on genre, release date, and popularity.
