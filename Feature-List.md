@@ -1,6 +1,6 @@
 Azon is a clone of Amazon - a multinational technology and e-commerce company that offers a wide range of products and services, including online retail, cloud computing, digital streaming, and smart devices. Like Amazon users will be able to search through items and find products, and will able to add these products to their cart for purchase. They will be able to leave reviews and ratings on products and also read others reviews.
 
-### 1. Hosting on Readline (1 day)
+### 1. Hosting on Render (1 day)
 ### 2. User Authentication (2 days)
 * User will be able to log in, log out, and sign up
 * On successful login User will be able to leave reviews and purchase products on Azon
