@@ -7,3 +7,4 @@ Welcome to the Azon wiki!
 * [Feature List](https://github.com/Almoe099/Azon/wiki/Feature-List)
 * [Database Schema](https://github.com/Almoe099/Azon/wiki/Database-Schema)
 * [Sample State](https://github.com/Almoe099/Azon/wiki/Sample-State)
+* [Backend Routes](https://github.com/Almoe099/Azon/wiki/Backend-Routes)
