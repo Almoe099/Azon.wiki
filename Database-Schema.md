@@ -16,6 +16,7 @@
 * index on `session_token, unique: true`
 * `has_one cart`
 * `has_many reviews`
+* `has_many_products through cart`
 
 ## `products`
 
