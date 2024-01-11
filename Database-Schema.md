@@ -32,8 +32,17 @@
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary key          |
-| `quantity`   | integer   | not null                       |
 | `user_id`    | integer   | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+
+## `cartItems`
+
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `quantity`   | integer   | not null                       |
+| `cart_id`    | integer   | not null, indexed, foreign key |
 | `product_id` | integer   | not null, indexed, foreign key |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
