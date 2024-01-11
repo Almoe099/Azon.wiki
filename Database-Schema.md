@@ -27,7 +27,6 @@
 | `name`        | string    | not null, indexed, unique      |
 | `price`       | float     | not null                       |
 | `brand`       | string    | not null                       |
-| `color`       | string    | not null                       |
 | `category`    | string    | not null                       |
 | `dimensions`  | string    | not null                       |
 | `weight`      | string    | not null                       |
