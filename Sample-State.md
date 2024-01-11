@@ -48,8 +48,7 @@
     profile: []
   },
   session: {
-    currentUserId: 1,
-    currentProfileId: null
+    currentUserId: 1
   }
 }
 
