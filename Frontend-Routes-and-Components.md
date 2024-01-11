@@ -1,13 +1,13 @@
 ## Frontend Routes
 * `/`
   * `splash`
-* `/product/:productId`
+* `/product/:id`
   * `ProductDetails`
     * `ProductReviews`
 
 * `/cart`
   * `Cart`
-
+    *`CartItems`
 
 * `/account`
   * `UserProfile`
@@ -17,5 +17,5 @@
 * `/signup`
    * `Signup`
 
-* `/reviews/:productId`
-  * `ProductReviews`
+* `/reviews/:id`
+  * `ProductReview`
