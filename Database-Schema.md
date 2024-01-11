@@ -30,6 +30,7 @@
 | `color`       | string    | not null                       |
 | `category`    | string    | not null                       |
 | `dimensions`  | string    | not null                       |
+| `weight`      | string    | not null                       |
 | `description` | text      | not null                       |
 | `cart_id`     | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
