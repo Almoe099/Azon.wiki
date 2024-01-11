@@ -7,7 +7,7 @@
 
 * `/cart`
   * `Cart`
-    *`CartItems`
+    * `CartItems`
 
 * `/account`
   * `UserProfile`
