@@ -8,3 +8,4 @@ Welcome to the Azon wiki!
 * [Database Schema](https://github.com/Almoe099/Azon/wiki/Database-Schema)
 * [Sample State](https://github.com/Almoe099/Azon/wiki/Sample-State)
 * [Backend Routes](https://github.com/Almoe099/Azon/wiki/Backend-Routes)
+* [Frontend Routes and Components](https://github.com/Almoe099/Azon/wiki/Frontend-Routes-and-Components)
