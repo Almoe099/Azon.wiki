@@ -25,8 +25,8 @@
 | `id`          | integer   | not null, primary key          |
 | `name`        | string    | not null, indexed, unique      |
 | `price`       | float     | not null                       |
-| `brand`       | string    |                                |
 | `category`    | string    | not null                       |
+| `brand`       | string    |                                |
 | `dimensions`  | string    |                                |
 | `weight`      | string    |                                |
 | `description` | text      | not null                       |
