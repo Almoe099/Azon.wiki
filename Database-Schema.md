@@ -25,10 +25,10 @@
 | `id`          | integer   | not null, primary key          |
 | `name`        | string    | not null, indexed, unique      |
 | `price`       | float     | not null                       |
-| `brand`       | string    | not null                       |
+| `brand`       | string    |                                |
 | `category`    | string    | not null                       |
-| `dimensions`  | string    | not null                       |
-| `weight`      | string    | not null                       |
+| `dimensions`  | string    |                                |
+| `weight`      | string    |                                |
 | `description` | text      | not null                       |
 | `cart_id`     | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
